@@ -5,11 +5,12 @@ type Props = {
   todos: ToDo[];
 };
 
-const TodoList = ({ todos }: Props) => {
+function TodoList({ todos }: Props) {
+
   return (
     <ol>
       {todos.map((todo) => (
-        <li>{todo.title}</li>
+        <li key={todo.id}>{todo.title}</li>
       ))}
     </ol>
   );

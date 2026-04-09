@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import './App.css';
 import { TodoListWithLoading } from './TodoList';
+import { Loader } from './Loader'
 
 export type ToDo = {
   title: string;
@@ -19,7 +20,7 @@ function App() {
       });
   }, []);
 
-  return <TodoListWithLoading isLoading={loading} todos={todos} />;
+  return <TodoListWithLoading isLoading={loading} todos={todos} />
 }
 
 export default App;
